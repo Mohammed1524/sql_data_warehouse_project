@@ -1,0 +1,32 @@
+{
+  "best_model": "Hist Gradient Boosting",
+  "test": {
+    "Model": "Hist Gradient Boosting",
+    "Type": "model",
+    "RMSLE": 1.5014140938446452,
+    "R2 (log)": 0.6255608266637669,
+    "MAE (raw)": 10737.623546722312,
+    "RMSE (raw)": 1203956.1757297874,
+    "R2 (raw)": 0.00040086941925343567
+  },
+  "baseline_hist_mean": {
+    "Model": "Baseline: building+meter historical mean",
+    "Type": "baseline",
+    "RMSLE": 1.8213876313512265,
+    "R2 (log)": 0.44895753615403267,
+    "MAE (raw)": 11731.555765715584,
+    "RMSE (raw)": 1204032.3162569753,
+    "R2 (raw)": 0.0002744322399184096
+  },
+  "baseline_global_median": {
+    "Model": "Baseline: global median",
+    "Type": "baseline",
+    "RMSLE": 2.4722792869908723,
+    "R2 (log)": -0.015255525494295874,
+    "MAE (raw)": 14895.07468714864,
+    "RMSE (raw)": 1204274.200132655,
+    "R2 (raw)": -0.00012728751730661791
+  },
+  "cv_r2_log_mean": 0.5488200617915818,
+  "cv_r2_log_std": 0.1027859336119315
+}

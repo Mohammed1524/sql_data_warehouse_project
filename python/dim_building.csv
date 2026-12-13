@@ -1,0 +1,1449 @@
+﻿0,0,Education,7432,2008,NULL,silver.building_metadata,2026-11-16 14:41:46
+1,0,Education,2720,2004,NULL,silver.building_metadata,2026-11-16 14:41:46
+2,0,Education,5376,1991,NULL,silver.building_metadata,2026-11-16 14:41:46
+3,0,Education,23685,2002,NULL,silver.building_metadata,2026-11-16 14:41:46
+4,0,Education,116607,1975,NULL,silver.building_metadata,2026-11-16 14:41:46
+5,0,Education,8000,2000,NULL,silver.building_metadata,2026-11-16 14:41:46
+6,0,Lodging/residential,27926,1981,NULL,silver.building_metadata,2026-11-16 14:41:46
+7,0,Education,121074,1989,NULL,silver.building_metadata,2026-11-16 14:41:46
+8,0,Education,60809,2003,NULL,silver.building_metadata,2026-11-16 14:41:46
+9,0,Office,27000,2010,NULL,silver.building_metadata,2026-11-16 14:41:46
+10,0,Entertainment/public assembly,370773,1991,NULL,silver.building_metadata,2026-11-16 14:41:46
+11,0,Education,49073,1968,NULL,silver.building_metadata,2026-11-16 14:41:46
+12,0,Lodging/residential,37100,1999,NULL,silver.building_metadata,2026-11-16 14:41:46
+13,0,Education,99380,2000,NULL,silver.building_metadata,2026-11-16 14:41:46
+14,0,Education,86250,2013,NULL,silver.building_metadata,2026-11-16 14:41:46
+15,0,Office,83957,1974,NULL,silver.building_metadata,2026-11-16 14:41:46
+16,0,Education,54644,1996,NULL,silver.building_metadata,2026-11-16 14:41:46
+17,0,Office,15250,1980,NULL,silver.building_metadata,2026-11-16 14:41:46
+18,0,Education,111891,1996,NULL,silver.building_metadata,2026-11-16 14:41:46
+19,0,Office,18717,2004,NULL,silver.building_metadata,2026-11-16 14:41:46
+20,0,Education,110272,1977,NULL,silver.building_metadata,2026-11-16 14:41:46
+21,0,Office,7043,1990,NULL,silver.building_metadata,2026-11-16 14:41:46
+22,0,Education,3569,1996,NULL,silver.building_metadata,2026-11-16 14:41:46
+23,0,Education,130885,1985,NULL,silver.building_metadata,2026-11-16 14:41:46
+24,0,Education,105545,2001,NULL,silver.building_metadata,2026-11-16 14:41:46
+25,0,Office,103286,1969,NULL,silver.building_metadata,2026-11-16 14:41:46
+26,0,Office,26953,2005,NULL,silver.building_metadata,2026-11-16 14:41:46
+27,0,Lodging/residential,59200,1999,NULL,silver.building_metadata,2026-11-16 14:41:46
+28,0,Office,52957,2016,NULL,silver.building_metadata,2026-11-16 14:41:46
+29,0,Education,113866,2006,NULL,silver.building_metadata,2026-11-16 14:41:46
+30,0,Education,93897,1999,NULL,silver.building_metadata,2026-11-16 14:41:46
+31,0,Education,61904,2001,NULL,silver.building_metadata,2026-11-16 14:41:46
+32,0,Office,48392,2005,NULL,silver.building_metadata,2026-11-16 14:41:46
+33,0,Lodging/residential,38686,2002,NULL,silver.building_metadata,2026-11-16 14:41:46
+34,0,Lodging/residential,42731,2002,NULL,silver.building_metadata,2026-11-16 14:41:46
+35,0,Lodging/residential,41617,2002,NULL,silver.building_metadata,2026-11-16 14:41:46
+36,0,Lodging/residential,53130,2002,NULL,silver.building_metadata,2026-11-16 14:41:46
+37,0,Lodging/residential,53130,2002,NULL,silver.building_metadata,2026-11-16 14:41:46
+38,0,Office,12769,2013,NULL,silver.building_metadata,2026-11-16 14:41:46
+39,0,Office,64619,1969,NULL,silver.building_metadata,2026-11-16 14:41:46
+40,0,Entertainment/public assembly,26944,2001,NULL,silver.building_metadata,2026-11-16 14:41:46
+41,0,Office,93860,1968,NULL,silver.building_metadata,2026-11-16 14:41:46
+42,0,Other,226506,1968,NULL,silver.building_metadata,2026-11-16 14:41:46
+43,0,Retail,59071,1980,NULL,silver.building_metadata,2026-11-16 14:41:46
+44,0,Retail,283,1985,NULL,silver.building_metadata,2026-11-16 14:41:46
+45,0,Retail,15304,2016,NULL,silver.building_metadata,2026-11-16 14:41:46
+46,0,Retail,9045,2016,NULL,silver.building_metadata,2026-11-16 14:41:46
+47,0,Retail,31666,2008,NULL,silver.building_metadata,2026-11-16 14:41:46
+48,0,Other,9569,1989,NULL,silver.building_metadata,2026-11-16 14:41:46
+49,0,Lodging/residential,24456,1968,NULL,silver.building_metadata,2026-11-16 14:41:46
+50,0,Other,4698,1981,NULL,silver.building_metadata,2026-11-16 14:41:46
+51,0,Parking,387638,2014,NULL,silver.building_metadata,2026-11-16 14:41:46
+52,0,Education,106523,1970,NULL,silver.building_metadata,2026-11-16 14:41:46
+53,0,Office,87742,1971,NULL,silver.building_metadata,2026-11-16 14:41:46
+54,0,Education,7867,2011,NULL,silver.building_metadata,2026-11-16 14:41:46
+55,0,Office,16726,2011,NULL,silver.building_metadata,2026-11-16 14:41:46
+56,0,Lodging/residential,60088,2013,NULL,silver.building_metadata,2026-11-16 14:41:46
+57,0,Lodging/residential,65359,2013,NULL,silver.building_metadata,2026-11-16 14:41:46
+58,0,Lodging/residential,83379,2013,NULL,silver.building_metadata,2026-11-16 14:41:46
+59,0,Entertainment/public assembly,81337,2005,NULL,silver.building_metadata,2026-11-16 14:41:46
+60,0,Education,81576,1997,NULL,silver.building_metadata,2026-11-16 14:41:46
+61,0,Lodging/residential,38686,2001,NULL,silver.building_metadata,2026-11-16 14:41:46
+62,0,Lodging/residential,42731,2001,NULL,silver.building_metadata,2026-11-16 14:41:46
+63,0,Lodging/residential,41617,2001,NULL,silver.building_metadata,2026-11-16 14:41:46
+64,0,Lodging/residential,53130,2001,NULL,silver.building_metadata,2026-11-16 14:41:46
+65,0,Lodging/residential,53130,2001,NULL,silver.building_metadata,2026-11-16 14:41:46
+66,0,Lodging/residential,37241,1981,NULL,silver.building_metadata,2026-11-16 14:41:46
+67,0,Lodging/residential,24456,1968,NULL,silver.building_metadata,2026-11-16 14:41:46
+68,0,Parking,487433,2007,NULL,silver.building_metadata,2026-11-16 14:41:46
+69,0,Parking,387638,2000,NULL,silver.building_metadata,2026-11-16 14:41:46
+70,0,Parking,387638,2007,NULL,silver.building_metadata,2026-11-16 14:41:46
+71,0,Parking,387638,1998,NULL,silver.building_metadata,2026-11-16 14:41:46
+72,0,Parking,387638,2002,NULL,silver.building_metadata,2026-11-16 14:41:46
+73,0,Parking,387638,2008,NULL,silver.building_metadata,2026-11-16 14:41:46
+74,0,Parking,387638,1997,NULL,silver.building_metadata,2026-11-16 14:41:46
+75,0,Education,80942,2010,NULL,silver.building_metadata,2026-11-16 14:41:46
+76,0,Education,128887,2009,NULL,silver.building_metadata,2026-11-16 14:41:46
+77,0,Lodging/residential,24456,1968,NULL,silver.building_metadata,2026-11-16 14:41:46
+78,0,Education,76257,2007,NULL,silver.building_metadata,2026-11-16 14:41:46
+79,0,Office,36240,2010,NULL,silver.building_metadata,2026-11-16 14:41:46
+80,0,Office,156111,2001,NULL,silver.building_metadata,2026-11-16 14:41:46
+81,0,Other,3025,1979,NULL,silver.building_metadata,2026-11-16 14:41:46
+82,0,Office,10743,1974,NULL,silver.building_metadata,2026-11-16 14:41:46
+83,0,Other,2070,1996,NULL,silver.building_metadata,2026-11-16 14:41:46
+84,0,Office,4038,1986,NULL,silver.building_metadata,2026-11-16 14:41:46
+85,0,Lodging/residential,37241,1981,NULL,silver.building_metadata,2026-11-16 14:41:46
+86,0,Education,10932,1986,NULL,silver.building_metadata,2026-11-16 14:41:46
+87,0,Entertainment/public assembly,6412,2006,NULL,silver.building_metadata,2026-11-16 14:41:46
+88,0,Entertainment/public assembly,76527,2007,NULL,silver.building_metadata,2026-11-16 14:41:46
+89,0,Retail,161755,1996,NULL,silver.building_metadata,2026-11-16 14:41:46
+90,0,Lodging/residential,59200,1999,NULL,silver.building_metadata,2026-11-16 14:41:46
+91,0,Education,68094,2003,NULL,silver.building_metadata,2026-11-16 14:41:46
+92,0,Office,10779,1970,NULL,silver.building_metadata,2026-11-16 14:41:46
+93,0,Office,33370,1982,NULL,silver.building_metadata,2026-11-16 14:41:46
+94,0,Education,29469,1968,NULL,silver.building_metadata,2026-11-16 14:41:46
+95,0,Lodging/residential,200933,2006,NULL,silver.building_metadata,2026-11-16 14:41:46
+96,0,Lodging/residential,200933,2006,NULL,silver.building_metadata,2026-11-16 14:41:46
+97,0,Lodging/residential,187647,2007,NULL,silver.building_metadata,2026-11-16 14:41:46
+98,0,Lodging/residential,200933,2007,NULL,silver.building_metadata,2026-11-16 14:41:46
+99,0,Office,2260,2016,NULL,silver.building_metadata,2026-11-16 14:41:46
+100,0,Lodging/residential,24456,1968,NULL,silver.building_metadata,2026-11-16 14:41:46
+101,0,Office,18860,1986,NULL,silver.building_metadata,2026-11-16 14:41:46
+102,0,Office,15876,1983,NULL,silver.building_metadata,2026-11-16 14:41:46
+103,0,Education,21657,2016,NULL,silver.building_metadata,2026-11-16 14:41:46
+104,0,Office,45330,2003,NULL,silver.building_metadata,2026-11-16 14:41:46
+105,1,Education,50623,NULL,5,silver.building_metadata,2026-11-16 14:41:46
+106,1,Education,5374,NULL,4,silver.building_metadata,2026-11-16 14:41:46
+107,1,Education,97532,2005,10,silver.building_metadata,2026-11-16 14:41:46
+108,1,Education,81580,1913,5,silver.building_metadata,2026-11-16 14:41:46
+109,1,Education,56995,1953,6,silver.building_metadata,2026-11-16 14:41:46
+110,1,Education,27814,2006,8,silver.building_metadata,2026-11-16 14:41:46
+111,1,Education,118338,1909,7,silver.building_metadata,2026-11-16 14:41:46
+112,1,Education,32206,NULL,6,silver.building_metadata,2026-11-16 14:41:46
+113,1,Education,100481,1958,9,silver.building_metadata,2026-11-16 14:41:46
+114,1,Education,139683,1958,13,silver.building_metadata,2026-11-16 14:41:46
+115,1,Education,129716,1968,6,silver.building_metadata,2026-11-16 14:41:46
+116,1,Education,37265,NULL,5,silver.building_metadata,2026-11-16 14:41:46
+117,1,Education,15489,2004,4,silver.building_metadata,2026-11-16 14:41:46
+118,1,Education,138316,1960,8,silver.building_metadata,2026-11-16 14:41:46
+119,1,Education,91149,2007,7,silver.building_metadata,2026-11-16 14:41:46
+120,1,Education,68211,1976,7,silver.building_metadata,2026-11-16 14:41:46
+121,1,Education,150318,1906,9,silver.building_metadata,2026-11-16 14:41:46
+122,1,Education,83043,1991,6,silver.building_metadata,2026-11-16 14:41:46
+123,1,Education,61204,1989,6,silver.building_metadata,2026-11-16 14:41:46
+124,1,Education,38319,1900,6,silver.building_metadata,2026-11-16 14:41:46
+125,1,Education,16802,1995,6,silver.building_metadata,2026-11-16 14:41:46
+126,1,Education,21539,2004,5,silver.building_metadata,2026-11-16 14:41:46
+127,1,Lodging/residential,27071,NULL,6,silver.building_metadata,2026-11-16 14:41:46
+128,1,Lodging/residential,102774,1956,7,silver.building_metadata,2026-11-16 14:41:46
+129,1,Lodging/residential,102957,1968,7,silver.building_metadata,2026-11-16 14:41:46
+130,1,Lodging/residential,62893,1960,16,silver.building_metadata,2026-11-16 14:41:46
+131,1,Lodging/residential,66661,1930,7,silver.building_metadata,2026-11-16 14:41:46
+132,1,Lodging/residential,83108,1995,8,silver.building_metadata,2026-11-16 14:41:46
+133,1,Lodging/residential,64723,1960,8,silver.building_metadata,2026-11-16 14:41:46
+134,1,Lodging/residential,49589,1998,8,silver.building_metadata,2026-11-16 14:41:46
+135,1,Lodging/residential,66532,1967,10,silver.building_metadata,2026-11-16 14:41:46
+136,1,Lodging/residential,56467,1960,9,silver.building_metadata,2026-11-16 14:41:46
+137,1,Entertainment/public assembly,64024,1967,6,silver.building_metadata,2026-11-16 14:41:46
+138,1,Public services,118231,NULL,6,silver.building_metadata,2026-11-16 14:41:46
+139,1,Public services,56629,1900,6,silver.building_metadata,2026-11-16 14:41:46
+140,1,Office,50020,NULL,11,silver.building_metadata,2026-11-16 14:41:46
+141,1,Office,44789,1919,5,silver.building_metadata,2026-11-16 14:41:46
+142,1,Office,45348,NULL,4,silver.building_metadata,2026-11-16 14:41:46
+143,1,Office,40085,NULL,4,silver.building_metadata,2026-11-16 14:41:46
+144,1,Office,57673,NULL,5,silver.building_metadata,2026-11-16 14:41:46
+145,1,Office,14219,NULL,4,silver.building_metadata,2026-11-16 14:41:46
+146,1,Office,31614,1956,8,silver.building_metadata,2026-11-16 14:41:46
+147,1,Office,82548,1977,7,silver.building_metadata,2026-11-16 14:41:46
+148,1,Office,174601,1960,12,silver.building_metadata,2026-11-16 14:41:46
+149,1,Office,81881,1960,8,silver.building_metadata,2026-11-16 14:41:46
+150,1,Office,65657,1955,8,silver.building_metadata,2026-11-16 14:41:46
+151,1,Office,30495,1997,8,silver.building_metadata,2026-11-16 14:41:46
+152,1,Office,10301,1970,2,silver.building_metadata,2026-11-16 14:41:46
+153,1,Office,16092,1965,3,silver.building_metadata,2026-11-16 14:41:46
+154,1,Office,34455,1907,8,silver.building_metadata,2026-11-16 14:41:46
+155,1,Office,51688,1930,8,silver.building_metadata,2026-11-16 14:41:46
+156,2,Public services,43681,2007,NULL,silver.building_metadata,2026-11-16 14:41:46
+157,2,Office,5258,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+158,2,Office,10135,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+159,2,Education,9788,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+160,2,Entertainment/public assembly,15786,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+161,2,Education,11329,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+162,2,Education,98829,1968,NULL,silver.building_metadata,2026-11-16 14:41:46
+163,2,Education,72102,1970,NULL,silver.building_metadata,2026-11-16 14:41:46
+164,2,Warehouse/storage,12908,1979,NULL,silver.building_metadata,2026-11-16 14:41:46
+165,2,Warehouse/storage,3877,1975,NULL,silver.building_metadata,2026-11-16 14:41:46
+166,2,Lodging/residential,553210,2009,NULL,silver.building_metadata,2026-11-16 14:41:46
+167,2,Lodging/residential,86323,1956,NULL,silver.building_metadata,2026-11-16 14:41:46
+168,2,Education,183460,2005,NULL,silver.building_metadata,2026-11-16 14:41:46
+169,2,Education,179559,2006,NULL,silver.building_metadata,2026-11-16 14:41:46
+170,2,Retail,45224,1982,NULL,silver.building_metadata,2026-11-16 14:41:46
+171,2,Office,131797,1968,NULL,silver.building_metadata,2026-11-16 14:41:46
+172,2,Office,121440,1983,NULL,silver.building_metadata,2026-11-16 14:41:46
+173,2,Education,90903,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+174,2,Education,90900,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+175,2,Education,111635,1989,NULL,silver.building_metadata,2026-11-16 14:41:46
+176,2,Education,62238,1970,NULL,silver.building_metadata,2026-11-16 14:41:46
+177,2,Entertainment/public assembly,167066,1989,NULL,silver.building_metadata,2026-11-16 14:41:46
+178,2,Office,23392,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+179,2,Food sales and service,24867,2012,NULL,silver.building_metadata,2026-11-16 14:41:46
+180,2,Education,24586,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+181,2,Education,148829,2014,NULL,silver.building_metadata,2026-11-16 14:41:46
+182,2,Entertainment/public assembly,1022,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+183,2,Education,132518,1992,NULL,silver.building_metadata,2026-11-16 14:41:46
+184,2,Education,34171,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+185,2,Education,84300,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+186,2,Religious worship,1629,1948,NULL,silver.building_metadata,2026-11-16 14:41:46
+187,2,Education,44203,1950,NULL,silver.building_metadata,2026-11-16 14:41:46
+188,2,Office,23549,1941,NULL,silver.building_metadata,2026-11-16 14:41:46
+189,2,Education,7481,1969,NULL,silver.building_metadata,2026-11-16 14:41:46
+190,2,Education,137040,1957,NULL,silver.building_metadata,2026-11-16 14:41:46
+191,2,Education,78268,1964,NULL,silver.building_metadata,2026-11-16 14:41:46
+192,2,Education,151637,1983,NULL,silver.building_metadata,2026-11-16 14:41:46
+193,2,Office,6203,1999,NULL,silver.building_metadata,2026-11-16 14:41:46
+194,2,Office,155682,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+195,2,Office,9703,1940,NULL,silver.building_metadata,2026-11-16 14:41:46
+196,2,Entertainment/public assembly,40531,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+197,2,Public services,102856,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+198,2,Office,163959,2004,NULL,silver.building_metadata,2026-11-16 14:41:46
+199,2,Parking,405083,2004,NULL,silver.building_metadata,2026-11-16 14:41:46
+200,2,Entertainment/public assembly,143093,1964,NULL,silver.building_metadata,2026-11-16 14:41:46
+201,2,Education,219608,1992,NULL,silver.building_metadata,2026-11-16 14:41:46
+202,2,Lodging/residential,74682,2006,NULL,silver.building_metadata,2026-11-16 14:41:46
+203,2,Lodging/residential,63348,2007,NULL,silver.building_metadata,2026-11-16 14:41:46
+204,2,Lodging/residential,30949,1951,NULL,silver.building_metadata,2026-11-16 14:41:46
+205,2,Lodging/residential,60086,2001,NULL,silver.building_metadata,2026-11-16 14:41:46
+206,2,Public services,345837,1966,NULL,silver.building_metadata,2026-11-16 14:41:46
+207,2,Public services,99700,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+208,2,Healthcare,36904,1934,NULL,silver.building_metadata,2026-11-16 14:41:46
+209,2,Education,193294,2006,NULL,silver.building_metadata,2026-11-16 14:41:46
+210,2,Education,71248,2004,NULL,silver.building_metadata,2026-11-16 14:41:46
+211,2,Education,48411,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+212,2,Education,327256,2012,NULL,silver.building_metadata,2026-11-16 14:41:46
+213,2,Education,49662,1964,NULL,silver.building_metadata,2026-11-16 14:41:46
+214,2,Education,91273,1951,NULL,silver.building_metadata,2026-11-16 14:41:46
+215,2,Lodging/residential,36406,1940,NULL,silver.building_metadata,2026-11-16 14:41:46
+216,2,Education,137065,1964,NULL,silver.building_metadata,2026-11-16 14:41:46
+217,2,Education,282946,2003,NULL,silver.building_metadata,2026-11-16 14:41:46
+218,2,Public services,16411,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+219,2,Education,96124,1959,NULL,silver.building_metadata,2026-11-16 14:41:46
+220,2,Education,122592,1971,NULL,silver.building_metadata,2026-11-16 14:41:46
+221,2,Education,204349,1993,NULL,silver.building_metadata,2026-11-16 14:41:46
+222,2,Entertainment/public assembly,11935,1939,NULL,silver.building_metadata,2026-11-16 14:41:46
+223,2,Education,261188,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+224,2,Education,272278,1955,NULL,silver.building_metadata,2026-11-16 14:41:46
+225,2,Lodging/residential,216526,1967,NULL,silver.building_metadata,2026-11-16 14:41:46
+226,2,Office,74180,1930,NULL,silver.building_metadata,2026-11-16 14:41:46
+227,2,Entertainment/public assembly,17132,1918,NULL,silver.building_metadata,2026-11-16 14:41:46
+228,2,Lodging/residential,49108,1951,NULL,silver.building_metadata,2026-11-16 14:41:46
+229,2,Education,140092,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+230,2,Education,10334,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+231,2,Education,33739,1939,NULL,silver.building_metadata,2026-11-16 14:41:46
+232,2,Entertainment/public assembly,24345,1981,NULL,silver.building_metadata,2026-11-16 14:41:46
+233,2,Education,25139,1970,NULL,silver.building_metadata,2026-11-16 14:41:46
+234,2,Education,179167,1971,NULL,silver.building_metadata,2026-11-16 14:41:46
+235,2,Education,9309,1970,NULL,silver.building_metadata,2026-11-16 14:41:46
+236,2,Entertainment/public assembly,144086,1989,NULL,silver.building_metadata,2026-11-16 14:41:46
+237,2,Public services,101262,1982,NULL,silver.building_metadata,2026-11-16 14:41:46
+238,2,Office,45017,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+239,2,Lodging/residential,106440,1963,NULL,silver.building_metadata,2026-11-16 14:41:46
+240,2,Lodging/residential,111304,1964,NULL,silver.building_metadata,2026-11-16 14:41:46
+241,2,Entertainment/public assembly,51999,1974,NULL,silver.building_metadata,2026-11-16 14:41:46
+242,2,Parking,157113,1987,NULL,silver.building_metadata,2026-11-16 14:41:46
+243,2,Parking,557217,2004,NULL,silver.building_metadata,2026-11-16 14:41:46
+244,2,Education,95717,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+245,2,Education,88486,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+246,2,Office,202435,1967,NULL,silver.building_metadata,2026-11-16 14:41:46
+247,2,Education,64560,1965,NULL,silver.building_metadata,2026-11-16 14:41:46
+248,2,Education,24643,1982,NULL,silver.building_metadata,2026-11-16 14:41:46
+249,2,Entertainment/public assembly,179449,1976,NULL,silver.building_metadata,2026-11-16 14:41:46
+250,2,Education,131710,1991,NULL,silver.building_metadata,2026-11-16 14:41:46
+251,2,Education,12773,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+252,2,Education,4314,1907,NULL,silver.building_metadata,2026-11-16 14:41:46
+253,2,Education,65907,1964,NULL,silver.building_metadata,2026-11-16 14:41:46
+254,2,Entertainment/public assembly,254766,1989,NULL,silver.building_metadata,2026-11-16 14:41:46
+255,2,Education,49078,1914,NULL,silver.building_metadata,2026-11-16 14:41:46
+256,2,Education,16744,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+257,2,Education,75650,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+258,2,Education,71224,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+259,2,Education,77469,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+260,2,Education,126985,1979,NULL,silver.building_metadata,2026-11-16 14:41:46
+261,2,Education,89770,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+262,2,Entertainment/public assembly,20804,1999,NULL,silver.building_metadata,2026-11-16 14:41:46
+263,2,Education,87673,1960,NULL,silver.building_metadata,2026-11-16 14:41:46
+264,2,Office,83660,1973,NULL,silver.building_metadata,2026-11-16 14:41:46
+265,2,Office,118966,1988,NULL,silver.building_metadata,2026-11-16 14:41:46
+266,2,Education,30543,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+267,2,Entertainment/public assembly,72193,2013,NULL,silver.building_metadata,2026-11-16 14:41:46
+268,2,Entertainment/public assembly,77844,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+269,2,Entertainment/public assembly,809530,1958,NULL,silver.building_metadata,2026-11-16 14:41:46
+270,2,Office,29778,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+271,2,Education,71421,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+272,2,Education,4583,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+273,2,Office,140345,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+274,2,Office,42214,1985,NULL,silver.building_metadata,2026-11-16 14:41:46
+275,2,Office,70832,2014,NULL,silver.building_metadata,2026-11-16 14:41:46
+276,2,Office,70837,2014,NULL,silver.building_metadata,2026-11-16 14:41:46
+277,2,Education,12761,1909,NULL,silver.building_metadata,2026-11-16 14:41:46
+278,2,Office,148101,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+279,2,Education,49384,1967,NULL,silver.building_metadata,2026-11-16 14:41:46
+280,2,Entertainment/public assembly,105505,2008,NULL,silver.building_metadata,2026-11-16 14:41:46
+281,2,Food sales and service,28862,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+282,2,Office,28750,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+283,2,Entertainment/public assembly,51920,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+284,2,Entertainment/public assembly,230259,1975,NULL,silver.building_metadata,2026-11-16 14:41:46
+285,2,Utility,21958,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+286,2,Lodging/residential,32841,1935,NULL,silver.building_metadata,2026-11-16 14:41:46
+287,2,Office,33713,1956,NULL,silver.building_metadata,2026-11-16 14:41:46
+288,2,Entertainment/public assembly,10733,2005,NULL,silver.building_metadata,2026-11-16 14:41:46
+289,2,Entertainment/public assembly,9666,2005,NULL,silver.building_metadata,2026-11-16 14:41:46
+290,2,Office,51732,1966,NULL,silver.building_metadata,2026-11-16 14:41:46
+291,3,Public services,90635,2011,NULL,silver.building_metadata,2026-11-16 14:41:46
+292,3,Public services,33743,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+293,3,Office,408000,2010,NULL,silver.building_metadata,2026-11-16 14:41:46
+294,3,Entertainment/public assembly,14913,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+295,3,Education,83400,1942,NULL,silver.building_metadata,2026-11-16 14:41:46
+296,3,Public services,22000,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+297,3,Education,66200,1950,NULL,silver.building_metadata,2026-11-16 14:41:46
+298,3,Entertainment/public assembly,39541,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+299,3,Education,356000,2014,NULL,silver.building_metadata,2026-11-16 14:41:46
+300,3,Education,62800,2014,NULL,silver.building_metadata,2026-11-16 14:41:46
+301,3,Public services,51176,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+302,3,Education,57100,2015,NULL,silver.building_metadata,2026-11-16 14:41:46
+303,3,Entertainment/public assembly,15950,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+304,3,Entertainment/public assembly,194300,1900,NULL,silver.building_metadata,2026-11-16 14:41:46
+305,3,Office,8637,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+306,3,Education,51500,1931,NULL,silver.building_metadata,2026-11-16 14:41:46
+307,3,Public services,10873,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+308,3,Public services,5033,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+309,3,Entertainment/public assembly,2067,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+310,3,Public services,22000,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+311,3,Education,50000,1928,NULL,silver.building_metadata,2026-11-16 14:41:46
+312,3,Entertainment/public assembly,6625,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+313,3,Education,103800,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+314,3,Education,225000,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+315,3,Entertainment/public assembly,20644,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+316,3,Public services,78550,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+317,3,Office,16098,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+318,3,Office,105000,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+319,3,Public services,13100,1929,NULL,silver.building_metadata,2026-11-16 14:41:46
+320,3,Education,105500,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+321,3,Public services,15913,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+322,3,Education,37083,1908,NULL,silver.building_metadata,2026-11-16 14:41:46
+323,3,Education,282200,1928,NULL,silver.building_metadata,2026-11-16 14:41:46
+324,3,Entertainment/public assembly,11910,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+325,3,Education,59200,1959,NULL,silver.building_metadata,2026-11-16 14:41:46
+326,3,Entertainment/public assembly,45548,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+327,3,Education,99325,1927,NULL,silver.building_metadata,2026-11-16 14:41:46
+328,3,Education,47200,1935,NULL,silver.building_metadata,2026-11-16 14:41:46
+329,3,Entertainment/public assembly,3133,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+330,3,Education,65000,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+331,3,Education,288800,1923,NULL,silver.building_metadata,2026-11-16 14:41:46
+332,3,Education,90400,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+333,3,Education,59900,1962,NULL,silver.building_metadata,2026-11-16 14:41:46
+334,3,Education,57100,1960,NULL,silver.building_metadata,2026-11-16 14:41:46
+335,3,Office,229000,2010,NULL,silver.building_metadata,2026-11-16 14:41:46
+336,3,Education,43000,1923,NULL,silver.building_metadata,2026-11-16 14:41:46
+337,3,Entertainment/public assembly,22334,1977,NULL,silver.building_metadata,2026-11-16 14:41:46
+338,3,Entertainment/public assembly,23803,1969,NULL,silver.building_metadata,2026-11-16 14:41:46
+339,3,Education,71100,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+340,3,Entertainment/public assembly,1843,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+341,3,Education,158000,1959,NULL,silver.building_metadata,2026-11-16 14:41:46
+342,3,Lodging/residential,15420,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+343,3,Public services,22000,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+344,3,Education,77500,1942,NULL,silver.building_metadata,2026-11-16 14:41:46
+345,3,Lodging/residential,7250,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+346,3,Entertainment/public assembly,17709,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+347,3,Education,75900,1974,NULL,silver.building_metadata,2026-11-16 14:41:46
+348,3,Public services,10577,1969,NULL,silver.building_metadata,2026-11-16 14:41:46
+349,3,Public services,45098,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+350,3,Education,83800,1944,NULL,silver.building_metadata,2026-11-16 14:41:46
+351,3,Education,58908,1910,NULL,silver.building_metadata,2026-11-16 14:41:46
+352,3,Education,144900,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+353,3,Education,99700,1955,NULL,silver.building_metadata,2026-11-16 14:41:46
+354,3,Education,77500,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+355,3,Education,182500,1970,NULL,silver.building_metadata,2026-11-16 14:41:46
+356,3,Public services,4336,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+357,3,Lodging/residential,2000,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+358,3,Education,77700,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+359,3,Public services,4925,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+360,3,Education,69600,1949,NULL,silver.building_metadata,2026-11-16 14:41:46
+361,3,Public services,13224,1965,NULL,silver.building_metadata,2026-11-16 14:41:46
+362,3,Public services,21368,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+363,3,Education,69300,2017,NULL,silver.building_metadata,2026-11-16 14:41:46
+364,3,Education,83800,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+365,3,Healthcare,819577,1922,NULL,silver.building_metadata,2026-11-16 14:41:46
+366,3,Public services,9941,1963,NULL,silver.building_metadata,2026-11-16 14:41:46
+367,3,Entertainment/public assembly,20584,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+368,3,Retail,16500,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+369,3,Public services,6431,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+370,3,Entertainment/public assembly,15960,2005,NULL,silver.building_metadata,2026-11-16 14:41:46
+371,3,Entertainment/public assembly,5554,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+372,3,Education,49100,1911,NULL,silver.building_metadata,2026-11-16 14:41:46
+373,3,Education,46484,1932,NULL,silver.building_metadata,2026-11-16 14:41:46
+374,3,Lodging/residential,350000,1949,NULL,silver.building_metadata,2026-11-16 14:41:46
+375,3,Office,850354,1989,NULL,silver.building_metadata,2026-11-16 14:41:46
+376,3,Office,585955,1942,NULL,silver.building_metadata,2026-11-16 14:41:46
+377,3,Public services,12506,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+378,3,Public services,35241,1978,NULL,silver.building_metadata,2026-11-16 14:41:46
+379,3,Entertainment/public assembly,7675,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+380,3,Education,95100,1927,NULL,silver.building_metadata,2026-11-16 14:41:46
+381,3,Entertainment/public assembly,1858,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+382,3,Education,47984,2002,NULL,silver.building_metadata,2026-11-16 14:41:46
+383,3,Warehouse/storage,27318,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+384,3,Office,13728,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+385,3,Public services,18432,1973,NULL,silver.building_metadata,2026-11-16 14:41:46
+386,3,Entertainment/public assembly,17262,2003,NULL,silver.building_metadata,2026-11-16 14:41:46
+387,3,Education,104200,2009,NULL,silver.building_metadata,2026-11-16 14:41:46
+388,3,Public services,30810,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+389,3,Education,57165,2014,NULL,silver.building_metadata,2026-11-16 14:41:46
+390,3,Office,34400,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+391,3,Education,87107,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+392,3,Education,53000,1912,NULL,silver.building_metadata,2026-11-16 14:41:46
+393,3,Education,59400,1900,NULL,silver.building_metadata,2026-11-16 14:41:46
+394,3,Entertainment/public assembly,3545,2000,NULL,silver.building_metadata,2026-11-16 14:41:46
+395,3,Public services,8925,1912,NULL,silver.building_metadata,2026-11-16 14:41:46
+396,3,Public services,16768,1980,NULL,silver.building_metadata,2026-11-16 14:41:46
+397,3,Public services,54061,2006,NULL,silver.building_metadata,2026-11-16 14:41:46
+398,3,Education,62200,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+399,3,Education,180000,1939,NULL,silver.building_metadata,2026-11-16 14:41:46
+400,3,Public services,19315,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+401,3,Entertainment/public assembly,12660,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+402,3,Public services,2818,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+403,3,Education,49500,1962,NULL,silver.building_metadata,2026-11-16 14:41:46
+404,3,Public services,5783,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+405,3,Education,82200,1916,NULL,silver.building_metadata,2026-11-16 14:41:46
+406,3,Entertainment/public assembly,2347,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+407,3,Education,325217,2006,NULL,silver.building_metadata,2026-11-16 14:41:46
+408,3,Entertainment/public assembly,16098,1929,NULL,silver.building_metadata,2026-11-16 14:41:46
+409,3,Education,38500,2016,NULL,silver.building_metadata,2026-11-16 14:41:46
+410,3,Education,64113,1924,NULL,silver.building_metadata,2026-11-16 14:41:46
+411,3,Entertainment/public assembly,6139,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+412,3,Education,110000,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+413,3,Warehouse/storage,14839,2005,NULL,silver.building_metadata,2026-11-16 14:41:46
+414,3,Entertainment/public assembly,36387,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+415,3,Education,41329,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+416,3,Public services,7079,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+417,3,Education,69600,1978,NULL,silver.building_metadata,2026-11-16 14:41:46
+418,3,Entertainment/public assembly,86120,1926,NULL,silver.building_metadata,2026-11-16 14:41:46
+419,3,Education,271300,1940,NULL,silver.building_metadata,2026-11-16 14:41:46
+420,3,Public services,81397,2004,NULL,silver.building_metadata,2026-11-16 14:41:46
+421,3,Entertainment/public assembly,11274,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+422,3,Public services,8726,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+423,3,Entertainment/public assembly,969,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+424,3,Public services,32527,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+425,3,Warehouse/storage,202829,1983,NULL,silver.building_metadata,2026-11-16 14:41:46
+426,3,Education,101400,1930,NULL,silver.building_metadata,2026-11-16 14:41:46
+427,3,Public services,14269,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+428,3,Entertainment/public assembly,1396,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+429,3,Public services,11934,1930,NULL,silver.building_metadata,2026-11-16 14:41:46
+430,3,Public services,23918,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+431,3,Parking,1760,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+432,3,Public services,103200,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+433,3,Entertainment/public assembly,23055,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+434,3,Education,39500,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+435,3,Office,29916,2002,NULL,silver.building_metadata,2026-11-16 14:41:46
+436,3,Lodging/residential,15574,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+437,3,Entertainment/public assembly,11651,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+438,3,Public services,36562,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+439,3,Office,62205,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+440,3,Public services,35033,1962,NULL,silver.building_metadata,2026-11-16 14:41:46
+441,3,Public services,3267,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+442,3,Education,70800,1964,NULL,silver.building_metadata,2026-11-16 14:41:46
+443,3,Education,109000,1940,NULL,silver.building_metadata,2026-11-16 14:41:46
+444,3,Public services,12945,1960,NULL,silver.building_metadata,2026-11-16 14:41:46
+445,3,Education,40950,1910,NULL,silver.building_metadata,2026-11-16 14:41:46
+446,3,Public services,43992,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+447,3,Public services,21472,2011,NULL,silver.building_metadata,2026-11-16 14:41:46
+448,3,Office,328760,1904,NULL,silver.building_metadata,2026-11-16 14:41:46
+449,3,Lodging/residential,18340,1900,NULL,silver.building_metadata,2026-11-16 14:41:46
+450,3,Education,116872,1931,NULL,silver.building_metadata,2026-11-16 14:41:46
+451,3,Entertainment/public assembly,5013,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+452,3,Education,155100,1931,NULL,silver.building_metadata,2026-11-16 14:41:46
+453,3,Public services,24875,1984,NULL,silver.building_metadata,2026-11-16 14:41:46
+454,3,Public services,16576,1932,NULL,silver.building_metadata,2026-11-16 14:41:46
+455,3,Healthcare,29192,2014,NULL,silver.building_metadata,2026-11-16 14:41:46
+456,3,Public services,14125,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+457,3,Education,79700,1932,NULL,silver.building_metadata,2026-11-16 14:41:46
+458,3,Entertainment/public assembly,4589,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+459,3,Entertainment/public assembly,36744,2004,NULL,silver.building_metadata,2026-11-16 14:41:46
+460,3,Public services,17927,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+461,3,Education,69400,1959,NULL,silver.building_metadata,2026-11-16 14:41:46
+462,3,Public services,9226,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+463,3,Public services,25000,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+464,3,Public services,9816,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+465,3,Office,6400,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+466,3,Public services,22500,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+467,3,Public services,47439,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+468,3,Office,40000,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+469,3,Public services,13044,1913,NULL,silver.building_metadata,2026-11-16 14:41:46
+470,3,Public services,24618,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+471,3,Education,170000,1956,NULL,silver.building_metadata,2026-11-16 14:41:46
+472,3,Education,69400,1911,NULL,silver.building_metadata,2026-11-16 14:41:46
+473,3,Public services,46007,1950,NULL,silver.building_metadata,2026-11-16 14:41:46
+474,3,Public services,10151,1966,NULL,silver.building_metadata,2026-11-16 14:41:46
+475,3,Office,474680,1986,NULL,silver.building_metadata,2026-11-16 14:41:46
+476,3,Entertainment/public assembly,1102,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+477,3,Public services,21600,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+478,3,Lodging/residential,31283,1935,NULL,silver.building_metadata,2026-11-16 14:41:46
+479,3,Public services,43955,1978,NULL,silver.building_metadata,2026-11-16 14:41:46
+480,3,Office,30000,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+481,3,Education,104294,1976,NULL,silver.building_metadata,2026-11-16 14:41:46
+482,3,Education,394000,2013,NULL,silver.building_metadata,2026-11-16 14:41:46
+483,3,Education,207000,1935,NULL,silver.building_metadata,2026-11-16 14:41:46
+484,3,Public services,18000,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+485,3,Public services,22000,2007,NULL,silver.building_metadata,2026-11-16 14:41:46
+486,3,Education,86375,1903,NULL,silver.building_metadata,2026-11-16 14:41:46
+487,3,Education,66600,1959,NULL,silver.building_metadata,2026-11-16 14:41:46
+488,3,Education,69600,1908,NULL,silver.building_metadata,2026-11-16 14:41:46
+489,3,Education,85039,1925,NULL,silver.building_metadata,2026-11-16 14:41:46
+490,3,Education,98900,1961,NULL,silver.building_metadata,2026-11-16 14:41:46
+491,3,Education,66600,1970,NULL,silver.building_metadata,2026-11-16 14:41:46
+492,3,Education,193800,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+493,3,Education,283000,2014,NULL,silver.building_metadata,2026-11-16 14:41:46
+494,3,Education,72800,1959,NULL,silver.building_metadata,2026-11-16 14:41:46
+495,3,Education,47500,1968,NULL,silver.building_metadata,2026-11-16 14:41:46
+496,3,Public services,16200,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+497,3,Public services,7732,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+498,3,Entertainment/public assembly,14842,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+499,3,Education,376507,2011,NULL,silver.building_metadata,2026-11-16 14:41:46
+500,3,Education,99975,1968,NULL,silver.building_metadata,2026-11-16 14:41:46
+501,3,Education,66404,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+502,3,Public services,6010,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+503,3,Other,10762,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+504,3,Warehouse/storage,112536,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+505,3,Warehouse/storage,51622,1975,NULL,silver.building_metadata,2026-11-16 14:41:46
+506,3,Other,34400,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+507,3,Education,61151,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+508,3,Other,112283,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+509,3,Other,10578,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+510,3,Public services,4581,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+511,3,Public services,12316,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+512,3,Lodging/residential,5000,2010,NULL,silver.building_metadata,2026-11-16 14:41:46
+513,3,Public services,112283,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+514,3,Public services,12750,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+515,3,Education,63900,1921,NULL,silver.building_metadata,2026-11-16 14:41:46
+516,3,Public services,9000,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+517,3,Lodging/residential,2210,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+518,3,Public services,555243,1941,NULL,silver.building_metadata,2026-11-16 14:41:46
+519,3,Public services,461647,1976,NULL,silver.building_metadata,2026-11-16 14:41:46
+520,3,Office,27600,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+521,3,Public services,12000,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+522,3,Office,8000,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+523,3,Entertainment/public assembly,9726,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+524,3,Public services,134114,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+525,3,Public services,9062,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+526,3,Public services,7636,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+527,3,Public services,9392,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+528,3,Public services,11143,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+529,3,Public services,14519,1908,NULL,silver.building_metadata,2026-11-16 14:41:46
+530,3,Public services,144000,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+531,3,Public services,68203,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+532,3,Entertainment/public assembly,7133,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+533,3,Lodging/residential,11900,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+534,3,Entertainment/public assembly,898,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+535,3,Healthcare,15000,2010,NULL,silver.building_metadata,2026-11-16 14:41:46
+536,3,Entertainment/public assembly,1962,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+537,3,Education,73200,1959,NULL,silver.building_metadata,2026-11-16 14:41:46
+538,3,Religious worship,10000,2010,NULL,silver.building_metadata,2026-11-16 14:41:46
+539,3,Entertainment/public assembly,1473,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+540,3,Education,88300,1909,NULL,silver.building_metadata,2026-11-16 14:41:46
+541,3,Lodging/residential,2582,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+542,3,Education,66900,1969,NULL,silver.building_metadata,2026-11-16 14:41:46
+543,3,Entertainment/public assembly,801,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+544,3,Public services,110800,1972,NULL,silver.building_metadata,2026-11-16 14:41:46
+545,3,Education,21903,1931,NULL,silver.building_metadata,2026-11-16 14:41:46
+546,3,Public services,400000,1971,NULL,silver.building_metadata,2026-11-16 14:41:46
+547,3,Healthcare,23903,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+548,3,Healthcare,9813,2010,NULL,silver.building_metadata,2026-11-16 14:41:46
+549,3,Public services,12754,1968,NULL,silver.building_metadata,2026-11-16 14:41:46
+550,3,Public services,16000,2014,NULL,silver.building_metadata,2026-11-16 14:41:46
+551,3,Office,30525,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+552,3,Public services,20110,1936,NULL,silver.building_metadata,2026-11-16 14:41:46
+553,3,Education,37800,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+554,3,Entertainment/public assembly,26187,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+555,3,Education,22400,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+556,3,Healthcare,450000,2012,NULL,silver.building_metadata,2026-11-16 14:41:46
+557,3,Public services,19000,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+558,3,Office,89315,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+559,3,Education,48994,2015,NULL,silver.building_metadata,2026-11-16 14:41:46
+560,3,Office,340000,2010,NULL,silver.building_metadata,2026-11-16 14:41:46
+561,3,Office,295000,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+562,3,Education,235000,2013,NULL,silver.building_metadata,2026-11-16 14:41:46
+563,3,Office,31346,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+564,3,Public services,89315,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+565,4,Education,15326,1954,2,silver.building_metadata,2026-11-16 14:41:46
+566,4,Education,2010,1957,1,silver.building_metadata,2026-11-16 14:41:46
+567,4,Entertainment/public assembly,82670,2016,4,silver.building_metadata,2026-11-16 14:41:46
+568,4,Education,14150,1974,2,silver.building_metadata,2026-11-16 14:41:46
+569,4,Education,86091,1964,8,silver.building_metadata,2026-11-16 14:41:46
+570,4,Education,193202,1964,10,silver.building_metadata,2026-11-16 14:41:46
+571,4,Education,47954,1980,3,silver.building_metadata,2026-11-16 14:41:46
+572,4,Education,94175,1964,9,silver.building_metadata,2026-11-16 14:41:46
+573,4,Education,23815,1914,4,silver.building_metadata,2026-11-16 14:41:46
+574,4,Education,56343,1905,4,silver.building_metadata,2026-11-16 14:41:46
+575,4,Technology/science,33167,1963,4,silver.building_metadata,2026-11-16 14:41:46
+576,4,Education,86465,2014,7,silver.building_metadata,2026-11-16 14:41:46
+577,4,Education,113589,1958,3,silver.building_metadata,2026-11-16 14:41:46
+578,4,Lodging/residential,71994,2004,4,silver.building_metadata,2026-11-16 14:41:46
+579,4,Education,7781,1910,4,silver.building_metadata,2026-11-16 14:41:46
+580,4,Education,104016,1960,4,silver.building_metadata,2026-11-16 14:41:46
+581,4,Lodging/residential,23012,1930,3,silver.building_metadata,2026-11-16 14:41:46
+582,4,Education,14542,1920,4,silver.building_metadata,2026-11-16 14:41:46
+583,4,Education,206054,1950,9,silver.building_metadata,2026-11-16 14:41:46
+584,4,Education,137806,1967,8,silver.building_metadata,2026-11-16 14:41:46
+585,4,Public services,132394,1949,7,silver.building_metadata,2026-11-16 14:41:46
+586,4,Public services,166514,1917,5,silver.building_metadata,2026-11-16 14:41:46
+587,4,Technology/science,53234,1942,5,silver.building_metadata,2026-11-16 14:41:46
+588,4,Education,21866,1911,4,silver.building_metadata,2026-11-16 14:41:46
+589,4,Education,305268,1952,8,silver.building_metadata,2026-11-16 14:41:46
+590,4,Education,8516,1920,2,silver.building_metadata,2026-11-16 14:41:46
+591,4,Entertainment/public assembly,59326,1932,1,silver.building_metadata,2026-11-16 14:41:46
+592,4,Education,120694,2012,7,silver.building_metadata,2026-11-16 14:41:46
+593,4,Education,66203,2015,6,silver.building_metadata,2026-11-16 14:41:46
+594,4,Education,177281,1964,7,silver.building_metadata,2026-11-16 14:41:46
+595,4,Education,270413,1971,14,silver.building_metadata,2026-11-16 14:41:46
+596,4,Education,18474,1923,4,silver.building_metadata,2026-11-16 14:41:46
+597,4,Public services,189425,1994,4,silver.building_metadata,2026-11-16 14:41:46
+598,4,Public services,68701,1930,4,silver.building_metadata,2026-11-16 14:41:46
+599,4,Education,25996,1954,4,silver.building_metadata,2026-11-16 14:41:46
+600,4,Education,44182,1917,5,silver.building_metadata,2026-11-16 14:41:46
+601,4,Entertainment/public assembly,11910,1903,2,silver.building_metadata,2026-11-16 14:41:46
+602,4,Entertainment/public assembly,238065,1933,6,silver.building_metadata,2026-11-16 14:41:46
+603,4,Public services,29063,2004,3,silver.building_metadata,2026-11-16 14:41:46
+604,4,Education,8463,NULL,3,silver.building_metadata,2026-11-16 14:41:46
+605,4,Education,51020,1924,5,silver.building_metadata,2026-11-16 14:41:46
+606,4,Utility,23432,1999,2,silver.building_metadata,2026-11-16 14:41:46
+607,4,Education,34825,1999,2,silver.building_metadata,2026-11-16 14:41:46
+608,4,Entertainment/public assembly,124197,1927,3,silver.building_metadata,2026-11-16 14:41:46
+609,4,Education,141461,1907,6,silver.building_metadata,2026-11-16 14:41:46
+610,4,Entertainment/public assembly,30160,1958,4,silver.building_metadata,2026-11-16 14:41:46
+611,4,Education,128126,1966,7,silver.building_metadata,2026-11-16 14:41:46
+612,4,Education,77055,1917,4,silver.building_metadata,2026-11-16 14:41:46
+613,4,Entertainment/public assembly,1305,1995,1,silver.building_metadata,2026-11-16 14:41:46
+614,4,Lodging/residential,185200,1930,8,silver.building_metadata,2026-11-16 14:41:46
+615,4,Education,153700,1990,7,silver.building_metadata,2026-11-16 14:41:46
+616,4,Education,117814,1959,6,silver.building_metadata,2026-11-16 14:41:46
+617,4,Education,182943,1963,11,silver.building_metadata,2026-11-16 14:41:46
+618,4,Education,148032,1924,5,silver.building_metadata,2026-11-16 14:41:46
+619,4,Education,68146,1948,6,silver.building_metadata,2026-11-16 14:41:46
+620,4,Education,220703,2011,9,silver.building_metadata,2026-11-16 14:41:46
+621,4,Parking,387,1955,1,silver.building_metadata,2026-11-16 14:41:46
+622,4,Education,123612,1961,7,silver.building_metadata,2026-11-16 14:41:46
+623,4,Education,49388,1931,6,silver.building_metadata,2026-11-16 14:41:46
+624,4,Education,46204,1941,5,silver.building_metadata,2026-11-16 14:41:46
+625,4,Education,55516,1978,5,silver.building_metadata,2026-11-16 14:41:46
+626,4,Public services,130581,1970,5,silver.building_metadata,2026-11-16 14:41:46
+627,4,Education,56637,1953,5,silver.building_metadata,2026-11-16 14:41:46
+628,4,Education,40706,1958,3,silver.building_metadata,2026-11-16 14:41:46
+629,4,Education,40835,1931,6,silver.building_metadata,2026-11-16 14:41:46
+630,4,Education,93420,1948,5,silver.building_metadata,2026-11-16 14:41:46
+631,4,Education,23533,1906,3,silver.building_metadata,2026-11-16 14:41:46
+632,4,Education,41297,1959,6,silver.building_metadata,2026-11-16 14:41:46
+633,4,Parking,98539,1989,2,silver.building_metadata,2026-11-16 14:41:46
+634,4,Education,4000,1910,4,silver.building_metadata,2026-11-16 14:41:46
+635,4,Education,7122,1909,3,silver.building_metadata,2026-11-16 14:41:46
+636,4,Education,6564,1909,3,silver.building_metadata,2026-11-16 14:41:46
+637,4,Education,4189,1929,3,silver.building_metadata,2026-11-16 14:41:46
+638,4,Education,7900,1923,4,silver.building_metadata,2026-11-16 14:41:46
+639,4,Education,14524,1964,2,silver.building_metadata,2026-11-16 14:41:46
+640,4,Entertainment/public assembly,36180,1966,9,silver.building_metadata,2026-11-16 14:41:46
+641,4,Education,109588,1994,8,silver.building_metadata,2026-11-16 14:41:46
+642,4,Education,30401,NULL,4,silver.building_metadata,2026-11-16 14:41:46
+643,4,Education,110919,1941,6,silver.building_metadata,2026-11-16 14:41:46
+644,4,Entertainment/public assembly,261091,1923,3,silver.building_metadata,2026-11-16 14:41:46
+645,4,Education,304333,2006,12,silver.building_metadata,2026-11-16 14:41:46
+646,4,Education,58733,1923,6,silver.building_metadata,2026-11-16 14:41:46
+647,4,Lodging/residential,86959,1942,5,silver.building_metadata,2026-11-16 14:41:46
+648,4,Education,154706,2009,11,silver.building_metadata,2026-11-16 14:41:46
+649,4,Education,116121,1996,10,silver.building_metadata,2026-11-16 14:41:46
+650,4,Education,75228,1993,4,silver.building_metadata,2026-11-16 14:41:46
+651,4,Parking,306140,2007,5,silver.building_metadata,2026-11-16 14:41:46
+652,4,Education,150887,1959,9,silver.building_metadata,2026-11-16 14:41:46
+653,4,Education,420885,1930,8,silver.building_metadata,2026-11-16 14:41:46
+654,4,Education,43910,1912,5,silver.building_metadata,2026-11-16 14:41:46
+655,4,Education,222434,1964,11,silver.building_metadata,2026-11-16 14:41:46
+656,5,Other,5769,1976,1,silver.building_metadata,2026-11-16 14:41:46
+657,5,Education,109071,1966,3,silver.building_metadata,2026-11-16 14:41:46
+658,5,Entertainment/public assembly,31075,1976,2,silver.building_metadata,2026-11-16 14:41:46
+659,5,Entertainment/public assembly,15306,1976,2,silver.building_metadata,2026-11-16 14:41:46
+660,5,Entertainment/public assembly,5447,1976,1,silver.building_metadata,2026-11-16 14:41:46
+661,5,Entertainment/public assembly,7427,1976,2,silver.building_metadata,2026-11-16 14:41:46
+662,5,Entertainment/public assembly,12777,1976,2,silver.building_metadata,2026-11-16 14:41:46
+663,5,Entertainment/public assembly,57189,1976,2,silver.building_metadata,2026-11-16 14:41:46
+664,5,Entertainment/public assembly,49492,1976,2,silver.building_metadata,2026-11-16 14:41:46
+665,5,Entertainment/public assembly,8773,1966,1,silver.building_metadata,2026-11-16 14:41:46
+666,5,Entertainment/public assembly,12045,1976,1,silver.building_metadata,2026-11-16 14:41:46
+667,5,Entertainment/public assembly,15715,1966,2,silver.building_metadata,2026-11-16 14:41:46
+668,5,Entertainment/public assembly,47275,1976,2,silver.building_metadata,2026-11-16 14:41:46
+669,5,Entertainment/public assembly,4768,1976,1,silver.building_metadata,2026-11-16 14:41:46
+670,5,Healthcare,18471,1966,1,silver.building_metadata,2026-11-16 14:41:46
+671,5,Lodging/residential,7589,1976,3,silver.building_metadata,2026-11-16 14:41:46
+672,5,Manufacturing/industrial,6329,1919,2,silver.building_metadata,2026-11-16 14:41:46
+673,5,Entertainment/public assembly,36307,1976,2,silver.building_metadata,2026-11-16 14:41:46
+674,5,Entertainment/public assembly,149704,1976,8,silver.building_metadata,2026-11-16 14:41:46
+675,5,Manufacturing/industrial,3853,1976,1,silver.building_metadata,2026-11-16 14:41:46
+676,5,Manufacturing/industrial,90697,1976,2,silver.building_metadata,2026-11-16 14:41:46
+677,5,Public services,7072,1919,2,silver.building_metadata,2026-11-16 14:41:46
+678,5,Public services,60977,1976,6,silver.building_metadata,2026-11-16 14:41:46
+679,5,Public services,43400,1976,3,silver.building_metadata,2026-11-16 14:41:46
+680,5,Public services,9849,1976,2,silver.building_metadata,2026-11-16 14:41:46
+681,5,Public services,41861,1919,3,silver.building_metadata,2026-11-16 14:41:46
+682,5,Entertainment/public assembly,64153,NULL,5,silver.building_metadata,2026-11-16 14:41:46
+683,5,Office,4650,1976,2,silver.building_metadata,2026-11-16 14:41:46
+684,5,Office,152471,1919,3,silver.building_metadata,2026-11-16 14:41:46
+685,5,Office,270034,1976,5,silver.building_metadata,2026-11-16 14:41:46
+686,5,Office,12206,1976,2,silver.building_metadata,2026-11-16 14:41:46
+687,5,Office,36221,1976,4,silver.building_metadata,2026-11-16 14:41:46
+688,5,Office,52302,1966,2,silver.building_metadata,2026-11-16 14:41:46
+689,5,Office,11442,1976,1,silver.building_metadata,2026-11-16 14:41:46
+690,5,Office,19429,1945,2,silver.building_metadata,2026-11-16 14:41:46
+691,5,Office,42647,1976,1,silver.building_metadata,2026-11-16 14:41:46
+692,5,Office,7416,1976,2,silver.building_metadata,2026-11-16 14:41:46
+693,5,Office,57436,1976,3,silver.building_metadata,2026-11-16 14:41:46
+694,5,Education,30613,1976,4,silver.building_metadata,2026-11-16 14:41:46
+695,5,Education,121062,1976,3,silver.building_metadata,2026-11-16 14:41:46
+696,5,Education,19041,1976,2,silver.building_metadata,2026-11-16 14:41:46
+697,5,Education,18697,1919,2,silver.building_metadata,2026-11-16 14:41:46
+698,5,Education,13939,1976,1,silver.building_metadata,2026-11-16 14:41:46
+699,5,Education,93764,1945,3,silver.building_metadata,2026-11-16 14:41:46
+700,5,Education,11464,1976,1,silver.building_metadata,2026-11-16 14:41:46
+701,5,Education,128682,1966,4,silver.building_metadata,2026-11-16 14:41:46
+702,5,Education,24251,1966,2,silver.building_metadata,2026-11-16 14:41:46
+703,5,Education,34563,1966,1,silver.building_metadata,2026-11-16 14:41:46
+704,5,Education,17050,1966,1,silver.building_metadata,2026-11-16 14:41:46
+705,5,Education,23605,1976,1,silver.building_metadata,2026-11-16 14:41:46
+706,5,Education,27685,1919,2,silver.building_metadata,2026-11-16 14:41:46
+707,5,Education,11270,1976,1,silver.building_metadata,2026-11-16 14:41:46
+708,5,Education,102429,1945,4,silver.building_metadata,2026-11-16 14:41:46
+709,5,Education,23067,1976,2,silver.building_metadata,2026-11-16 14:41:46
+710,5,Education,12088,1919,4,silver.building_metadata,2026-11-16 14:41:46
+711,5,Education,15414,1976,1,silver.building_metadata,2026-11-16 14:41:46
+712,5,Education,22949,1976,1,silver.building_metadata,2026-11-16 14:41:46
+713,5,Education,14973,1976,2,silver.building_metadata,2026-11-16 14:41:46
+714,5,Education,8730,1976,1,silver.building_metadata,2026-11-16 14:41:46
+715,5,Education,23153,1976,2,silver.building_metadata,2026-11-16 14:41:46
+716,5,Education,37265,1919,3,silver.building_metadata,2026-11-16 14:41:46
+717,5,Education,28826,1976,2,silver.building_metadata,2026-11-16 14:41:46
+718,5,Education,25866,1919,2,silver.building_metadata,2026-11-16 14:41:46
+719,5,Education,28363,1919,2,silver.building_metadata,2026-11-16 14:41:46
+720,5,Education,18202,1919,2,silver.building_metadata,2026-11-16 14:41:46
+721,5,Education,121471,1966,3,silver.building_metadata,2026-11-16 14:41:46
+722,5,Education,31635,1966,3,silver.building_metadata,2026-11-16 14:41:46
+723,5,Education,160038,1966,4,silver.building_metadata,2026-11-16 14:41:46
+724,5,Education,88856,1976,2,silver.building_metadata,2026-11-16 14:41:46
+725,5,Education,13789,1919,1,silver.building_metadata,2026-11-16 14:41:46
+726,5,Education,120566,1945,2,silver.building_metadata,2026-11-16 14:41:46
+727,5,Education,139113,1976,3,silver.building_metadata,2026-11-16 14:41:46
+728,5,Education,30300,1966,2,silver.building_metadata,2026-11-16 14:41:46
+729,5,Education,17190,1919,2,silver.building_metadata,2026-11-16 14:41:46
+730,5,Education,126045,1966,4,silver.building_metadata,2026-11-16 14:41:46
+731,5,Education,29149,1919,2,silver.building_metadata,2026-11-16 14:41:46
+732,5,Education,66187,1976,1,silver.building_metadata,2026-11-16 14:41:46
+733,5,Education,96929,1966,3,silver.building_metadata,2026-11-16 14:41:46
+734,5,Education,28191,1919,1,silver.building_metadata,2026-11-16 14:41:46
+735,5,Education,155807,2013,2,silver.building_metadata,2026-11-16 14:41:46
+736,5,Education,94658,1976,3,silver.building_metadata,2026-11-16 14:41:46
+737,5,Education,14790,1976,1,silver.building_metadata,2026-11-16 14:41:46
+738,5,Education,95433,1966,4,silver.building_metadata,2026-11-16 14:41:46
+739,5,Education,137046,1966,2,silver.building_metadata,2026-11-16 14:41:46
+740,5,Education,37975,1976,1,silver.building_metadata,2026-11-16 14:41:46
+741,5,Education,14025,1966,1,silver.building_metadata,2026-11-16 14:41:46
+742,5,Entertainment/public assembly,31829,1976,2,silver.building_metadata,2026-11-16 14:41:46
+743,5,Entertainment/public assembly,12185,1976,2,silver.building_metadata,2026-11-16 14:41:46
+744,5,Entertainment/public assembly,48642,1919,5,silver.building_metadata,2026-11-16 14:41:46
+745,6,Education,13512,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+746,6,Office,17879,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+747,6,Education,30531,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+748,6,Office,32766,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+749,6,Lodging/residential,35936,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+750,6,Education,35990,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+751,6,Office,37485,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+752,6,Public services,38671,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+753,6,Education,39558,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+754,6,Office,41337,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+755,6,Office,42129,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+756,6,Lodging/residential,44352,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+757,6,Education,46813,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+758,6,Lodging/residential,47007,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+759,6,Lodging/residential,48519,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+760,6,Office,49990,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+761,6,Entertainment/public assembly,52534,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+762,6,Education,53651,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+763,6,Office,54597,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+764,6,Education,58307,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+765,6,Entertainment/public assembly,58562,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+766,6,Office,64818,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+767,6,Office,70042,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+768,6,Education,75929,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+769,6,Education,77263,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+770,6,Education,80325,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+771,6,Lodging/residential,82911,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+772,6,Lodging/residential,87661,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+773,6,Lodging/residential,93313,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+774,6,Lodging/residential,93500,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+775,6,Office,104355,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+776,6,Office,104667,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+777,6,Lodging/residential,105791,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+778,6,Entertainment/public assembly,108339,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+779,6,Lodging/residential,113000,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+780,6,Education,120836,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+781,6,Lodging/residential,128044,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+782,6,Education,129344,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+783,6,Entertainment/public assembly,143110,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+784,6,Education,190817,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+785,6,Education,250000,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+786,6,Education,257000,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+787,6,Lodging/residential,278795,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+788,6,Public services,401753,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+789,7,Education,64583,1923,1,silver.building_metadata,2026-11-16 14:41:46
+790,7,Education,86111,1911,8,silver.building_metadata,2026-11-16 14:41:46
+791,7,Education,150695,NULL,5,silver.building_metadata,2026-11-16 14:41:46
+792,7,Education,333681,1938,3,silver.building_metadata,2026-11-16 14:41:46
+793,7,Education,150695,1964,6,silver.building_metadata,2026-11-16 14:41:46
+794,7,Education,731945,1969,11,silver.building_metadata,2026-11-16 14:41:46
+795,7,Education,387500,1960,6,silver.building_metadata,2026-11-16 14:41:46
+796,7,Education,226042,1965,2,silver.building_metadata,2026-11-16 14:41:46
+797,7,Education,764237,1979,13,silver.building_metadata,2026-11-16 14:41:46
+798,7,Education,409028,1970,21,silver.building_metadata,2026-11-16 14:41:46
+799,7,Education,527431,1976,26,silver.building_metadata,2026-11-16 14:41:46
+800,7,Education,64583,1955,2,silver.building_metadata,2026-11-16 14:41:46
+801,7,Education,484376,1952,5,silver.building_metadata,2026-11-16 14:41:46
+802,7,Education,290625,1995,19,silver.building_metadata,2026-11-16 14:41:46
+803,7,Education,182986,1962,3,silver.building_metadata,2026-11-16 14:41:46
+804,8,Office,175618,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+805,8,Entertainment/public assembly,3200,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+806,8,Other,28693,NULL,2,silver.building_metadata,2026-11-16 14:41:46
+807,8,Entertainment/public assembly,3000,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+808,8,Other,9357,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+809,8,Entertainment/public assembly,520,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+810,8,Entertainment/public assembly,3729,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+811,8,Public services,4848,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+812,8,Entertainment/public assembly,9894,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+813,8,Public services,5630,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+814,8,Public services,4371,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+815,8,Entertainment/public assembly,666,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+816,8,Entertainment/public assembly,356,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+817,8,Entertainment/public assembly,984,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+818,8,Public services,3648,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+819,8,Public services,6351,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+820,8,Entertainment/public assembly,648,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+821,8,Other,2555,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+822,8,Entertainment/public assembly,366,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+823,8,Public services,35253,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+824,8,Public services,7820,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+825,8,Public services,3592,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+826,8,Public services,19446,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+827,8,Office,5839,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+828,8,Other,102994,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+829,8,Warehouse/storage,15879,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+830,8,Warehouse/storage,15120,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+831,8,Entertainment/public assembly,4065,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+832,8,Public services,26507,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+833,8,Public services,6392,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+834,8,Public services,4934,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+835,8,Entertainment/public assembly,17220,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+836,8,Public services,8168,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+837,8,Public services,33246,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+838,8,Public services,18414,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+839,8,Office,14150,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+840,8,Other,41861,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+841,8,Office,5680,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+842,8,Public services,7292,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+843,8,Entertainment/public assembly,5380,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+844,8,Entertainment/public assembly,6944,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+845,8,Entertainment/public assembly,860,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+846,8,Entertainment/public assembly,481,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+847,8,Entertainment/public assembly,9303,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+848,8,Office,8552,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+849,8,Public services,6448,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+850,8,Public services,28590,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+851,8,Public services,16682,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+852,8,Public services,10800,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+853,8,Entertainment/public assembly,26495,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+854,8,Entertainment/public assembly,92288,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+855,8,Office,48300,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+856,8,Entertainment/public assembly,2956,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+857,8,Entertainment/public assembly,4000,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+858,8,Other,1566,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+859,8,Public services,4000,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+860,8,Other,12259,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+861,8,Other,4276,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+862,8,Other,27640,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+863,8,Public services,19823,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+864,8,Public services,16584,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+865,8,Public services,10174,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+866,8,Public services,10174,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+867,8,Public services,65913,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+868,8,Public services,60000,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+869,8,Entertainment/public assembly,875000,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+870,8,Entertainment/public assembly,755,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+871,8,Entertainment/public assembly,1536,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+872,8,Public services,3627,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+873,8,Office,40142,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+874,9,Office,181805,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+875,9,Lodging/residential,177708,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+876,9,Education,55240,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+877,9,Office,8004,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+878,9,Lodging/residential,41241,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+879,9,Education,110235,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+880,9,Education,157723,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+881,9,Entertainment/public assembly,344798,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+882,9,Education,39143,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+883,9,Education,399331,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+884,9,Education,38598,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+885,9,Lodging/residential,40697,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+886,9,Education,69799,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+887,9,Lodging/residential,69754,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+888,9,Entertainment/public assembly,137522,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+889,9,Education,126077,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+890,9,Education,202937,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+891,9,Education,50846,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+892,9,Services,481999,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+893,9,Education,47191,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+894,9,Education,101555,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+895,9,Education,55087,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+896,9,Education,245637,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+897,9,Education,37775,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+898,9,Public services,64749,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+899,9,Education,225014,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+900,9,Education,111623,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+901,9,Education,107730,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+902,9,Education,14561,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+903,9,Education,275793,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+904,9,Education,29961,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+905,9,Lodging/residential,39648,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+906,9,Lodging/residential,39649,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+907,9,Entertainment/public assembly,44564,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+908,9,Education,91254,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+909,9,Entertainment/public assembly,66121,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+910,9,Office,60096,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+911,9,Education,239638,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+912,9,Education,52559,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+913,9,Entertainment/public assembly,503634,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+914,9,Education,229973,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+915,9,Education,205141,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+916,9,Education,51778,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+917,9,Education,237702,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+918,9,Education,60621,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+919,9,Education,31233,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+920,9,Education,85623,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+921,9,Entertainment/public assembly,262162,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+922,9,Education,147205,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+923,9,Education,24992,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+924,9,Entertainment/public assembly,252268,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+925,9,Education,54405,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+926,9,Education,26033,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+927,9,Lodging/residential,745671,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+928,9,Education,179115,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+929,9,Education,199628,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+930,9,Office,20917,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+931,9,Education,216050,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+932,9,Lodging/residential,233937,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+933,9,Office,8525,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+934,9,Entertainment/public assembly,170607,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+935,9,Office,16135,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+936,9,Lodging/residential,11350,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+937,9,Lodging/residential,10346,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+938,9,Lodging/residential,11227,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+939,9,Lodging/residential,8051,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+940,9,Lodging/residential,8079,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+941,9,Lodging/residential,8079,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+942,9,Lodging/residential,57334,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+943,9,Entertainment/public assembly,5682,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+944,9,Services,389641,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+945,9,Office,332447,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+946,9,Education,177216,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+947,9,Education,91629,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+948,9,Entertainment/public assembly,20372,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+949,9,Lodging/residential,86786,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+950,9,Entertainment/public assembly,16052,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+951,9,Office,103924,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+952,9,Education,218024,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+953,9,Entertainment/public assembly,563782,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+954,9,Education,305224,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+955,9,Education,198488,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+956,9,Office,86167,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+957,9,Education,111195,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+958,9,Entertainment/public assembly,234819,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+959,9,Education,128536,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+960,9,Education,56137,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+961,9,Education,155882,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+962,9,Public services,492898,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+963,9,Lodging/residential,44784,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+964,9,Education,130577,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+965,9,Lodging/residential,45086,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+966,9,Education,393530,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+967,9,Entertainment/public assembly,119262,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+968,9,Education,153999,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+969,9,Education,193723,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+970,9,Services,346056,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+971,9,Lodging/residential,301307,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+972,9,Education,282152,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+973,9,Office,193960,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+974,9,Education,186572,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+975,9,Entertainment/public assembly,426472,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+976,9,Education,59498,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+977,9,Office,8837,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+978,9,Education,258491,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+979,9,Entertainment/public assembly,52357,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+980,9,Entertainment/public assembly,34819,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+981,9,Education,167055,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+982,9,Services,373416,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+983,9,Entertainment/public assembly,122122,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+984,9,Services,214252,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+985,9,Office,34758,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+986,9,Office,34072,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+987,9,Education,166395,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+988,9,Office,24463,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+989,9,Education,168696,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+990,9,Office,82939,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+991,9,Education,57811,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+992,9,Office,51483,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+993,9,Education,428647,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+994,9,Education,108392,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+995,9,Education,46230,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+996,9,Education,77632,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+997,9,Office,38173,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+998,10,Education,173479,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+999,10,Education,113580,NULL,2,silver.building_metadata,2026-11-16 14:41:46
+1000,10,Education,121146,NULL,2,silver.building_metadata,2026-11-16 14:41:46
+1001,10,Other,4482,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+1002,10,Entertainment/public assembly,161969,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+1003,10,Education,94751,NULL,3,silver.building_metadata,2026-11-16 14:41:46
+1004,10,Education,74886,NULL,2,silver.building_metadata,2026-11-16 14:41:46
+1005,10,Office,26325,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+1006,10,Office,26948,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+1007,10,Office,41933,NULL,2,silver.building_metadata,2026-11-16 14:41:46
+1008,10,Education,74420,NULL,2,silver.building_metadata,2026-11-16 14:41:46
+1009,10,Education,21892,NULL,2,silver.building_metadata,2026-11-16 14:41:46
+1010,10,Office,11419,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+1011,10,Education,65144,NULL,4,silver.building_metadata,2026-11-16 14:41:46
+1012,10,Education,23112,NULL,2,silver.building_metadata,2026-11-16 14:41:46
+1013,10,Education,67377,NULL,3,silver.building_metadata,2026-11-16 14:41:46
+1014,10,Office,43094,NULL,3,silver.building_metadata,2026-11-16 14:41:46
+1015,10,Other,4607,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+1016,10,Other,10103,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+1017,10,Technology/science,109263,NULL,6,silver.building_metadata,2026-11-16 14:41:46
+1018,10,Education,186840,NULL,2,silver.building_metadata,2026-11-16 14:41:46
+1019,10,Entertainment/public assembly,39788,NULL,5,silver.building_metadata,2026-11-16 14:41:46
+1020,10,Entertainment/public assembly,22101,NULL,2,silver.building_metadata,2026-11-16 14:41:46
+1021,10,Entertainment/public assembly,213762,NULL,2,silver.building_metadata,2026-11-16 14:41:46
+1022,10,Education,84346,NULL,2,silver.building_metadata,2026-11-16 14:41:46
+1023,10,Education,87976,NULL,2,silver.building_metadata,2026-11-16 14:41:46
+1024,10,Education,53855,NULL,2,silver.building_metadata,2026-11-16 14:41:46
+1025,10,Lodging/residential,52034,NULL,2,silver.building_metadata,2026-11-16 14:41:46
+1026,10,Lodging/residential,88480,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+1027,10,Lodging/residential,35465,NULL,2,silver.building_metadata,2026-11-16 14:41:46
+1028,11,Education,81390,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1029,11,Education,152559,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1030,11,Education,68030,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1031,11,Education,93206,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1032,11,Education,127632,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1033,12,Education,118489,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1034,12,Retail,3907,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+1035,12,Office,14585,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1036,12,Office,54207,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1037,12,Education,8805,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1038,12,Technology/science,9838,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1039,12,Education,30171,NULL,3,silver.building_metadata,2026-11-16 14:41:46
+1040,12,Office,126960,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1041,12,Education,8073,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1042,12,Office,29547,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1043,12,Office,27889,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1044,12,Education,150673,NULL,4,silver.building_metadata,2026-11-16 14:41:46
+1045,12,Office,33530,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1046,12,Education,201350,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1047,12,Public services,252952,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1048,12,Education,275610,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1049,12,Education,94399,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1050,12,Office,50493,NULL,2,silver.building_metadata,2026-11-16 14:41:46
+1051,12,Education,28406,NULL,1,silver.building_metadata,2026-11-16 14:41:46
+1052,12,Retail,45305,NULL,2,silver.building_metadata,2026-11-16 14:41:46
+1053,12,Office,21582,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1054,12,Education,204998,NULL,4,silver.building_metadata,2026-11-16 14:41:46
+1055,12,Education,86714,NULL,4,silver.building_metadata,2026-11-16 14:41:46
+1056,12,Education,72958,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1057,12,Education,26372,NULL,4,silver.building_metadata,2026-11-16 14:41:46
+1058,12,Education,84346,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1059,12,Entertainment/public assembly,116186,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1060,12,Entertainment/public assembly,71806,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1061,12,Retail,44218,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1062,12,Education,65843,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1063,12,Education,58157,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1064,12,Education,131212,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1065,12,Office,12152,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1066,12,Education,55800,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1067,12,Education,125701,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1068,12,Education,112956,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1069,13,Office,20864,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1070,13,Lodging/residential,230747,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1071,13,Office,10385,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1072,13,Healthcare,305000,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1073,13,Office,194111,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1074,13,Office,89858,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1075,13,Office,72709,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1076,13,Lodging/residential,117054,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1077,13,Entertainment/public assembly,19454,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1078,13,Entertainment/public assembly,80438,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1079,13,Education,14185,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1080,13,Education,207115,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1081,13,Manufacturing/industrial,11470,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1082,13,Office,57394,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1083,13,Education,100813,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1084,13,Office,122922,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1085,13,Education,58377,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1086,13,Office,143973,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1087,13,Office,56569,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1088,13,Education,287594,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1089,13,Office,62837,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1090,13,Office,305047,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1091,13,Lodging/residential,233341,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1092,13,Office,105167,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1093,13,Office,47578,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1094,13,Office,70852,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1095,13,Education,32256,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1096,13,Parking,83772,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1097,13,Office,157545,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1098,13,Office,131745,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1099,13,Education,332884,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1100,13,Lodging/residential,174924,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1101,13,Office,71936,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1102,13,Office,87187,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1103,13,Other,23903,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1104,13,Public services,199722,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1105,13,Food sales and service,33215,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1106,13,Office,92099,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1107,13,Education,184098,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1108,13,Parking,679614,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1109,13,Office,102191,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1110,13,Office,27145,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1111,13,Office,67839,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1112,13,Office,190471,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1113,13,Office,33401,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1114,13,Other,64810,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1115,13,Services,42028,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1116,13,Services,11681,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1117,13,Office,111424,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1118,13,Services,26926,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1119,13,Office,119509,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1120,13,Services,70040,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1121,13,Education,85732,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1122,13,Office,84365,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1123,13,Office,92994,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1124,13,Lodging/residential,153299,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1125,13,Parking,271492,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1126,13,Education,72332,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1127,13,Office,87131,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1128,13,Office,58703,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1129,13,Office,133100,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1130,13,Education,280225,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1131,13,Office,25463,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1132,13,Office,103926,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1133,13,Office,82302,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1134,13,Office,152946,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1135,13,Education,150393,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1136,13,Office,79782,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1137,13,Office,27452,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1138,13,Education,39988,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1139,13,Office,336650,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1140,13,Education,156483,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1141,13,Parking,20986,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1142,13,Office,103718,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1143,13,Office,96612,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1144,13,Office,152312,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1145,13,Manufacturing/industrial,35201,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1146,13,Public services,83155,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1147,13,Entertainment/public assembly,234476,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1148,13,Office,861524,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1149,13,Office,293990,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1150,13,Office,196043,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1151,13,Office,267536,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1152,13,Office,118858,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1153,13,Technology/science,89456,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1154,13,Lodging/residential,262156,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1155,13,Warehouse/storage,19059,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1156,13,Education,259989,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1157,13,Education,37107,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1158,13,Public services,294812,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1159,13,Office,671507,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1160,13,Office,80205,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1161,13,Office,53077,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1162,13,Office,72958,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1163,13,Parking,83919,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1164,13,Office,249457,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1165,13,Office,28991,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1166,13,Office,63771,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1167,13,Office,52748,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1168,13,Office,577101,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1169,13,Education,155439,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1170,13,Office,59476,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1171,13,Manufacturing/industrial,56851,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1172,13,Manufacturing/industrial,63847,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1173,13,Manufacturing/industrial,13091,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1174,13,Other,27648,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1175,13,Manufacturing/industrial,81372,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1176,13,Education,142672,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1177,13,Office,20444,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1178,13,Education,133072,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1179,13,Entertainment/public assembly,143228,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1180,13,Education,95182,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1181,13,Education,60606,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1182,13,Warehouse/storage,66585,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1183,13,Entertainment/public assembly,166856,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1184,13,Lodging/residential,74584,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1185,13,Office,129532,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1186,13,Lodging/residential,157070,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1187,13,Office,121714,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1188,13,Office,37096,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1189,13,Office,98212,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1190,13,Office,39807,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1191,13,Education,192152,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1192,13,Office,43587,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1193,13,Office,106511,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1194,13,Office,35829,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1195,13,Office,16472,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1196,13,Entertainment/public assembly,57201,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1197,13,Services,50552,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1198,13,Education,85164,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1199,13,Warehouse/storage,10559,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1200,13,Entertainment/public assembly,545351,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1201,13,Education,73597,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1202,13,Office,16805,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1203,13,Lodging/residential,138602,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1204,13,Office,38382,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1205,13,Parking,178270,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1206,13,Office,99946,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1207,13,Healthcare,74443,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1208,13,Healthcare,121585,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1209,13,Healthcare,115788,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1210,13,Office,92500,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1211,13,Office,94988,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1212,13,Public services,237518,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1213,13,Warehouse/storage,39464,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1214,13,Office,195437,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1215,13,Parking,100328,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1216,13,Office,15269,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1217,13,Education,73044,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1218,13,Entertainment/public assembly,268480,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1219,13,Office,91316,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1220,13,Public services,381221,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1221,13,Office,29062,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1222,13,Lodging/residential,187174,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1223,14,Office,52141,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1224,14,Office,23481,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1225,14,Office,122746,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1226,14,Education,27995,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1227,14,Education,76903,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1228,14,Office,162549,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1229,14,Office,27646,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1230,14,Office,22524,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1231,14,Education,13220,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1232,14,Education,181328,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1233,14,Education,43143,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1234,14,Education,46037,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1235,14,Public services,278369,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1236,14,Office,61756,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1237,14,Office,42755,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1238,14,Office,129707,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1239,14,Office,31300,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1240,14,Public services,73277,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1241,14,Healthcare,194188,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1242,14,Office,23871,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1243,14,Healthcare,237704,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1244,14,Public services,95526,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1245,14,Healthcare,35354,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1246,14,Office,50327,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1247,14,Food sales and service,69876,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1248,14,Office,78002,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1249,14,Office,159384,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1250,14,Education,232139,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1251,14,Education,104604,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1252,14,Education,116249,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1253,14,Education,134748,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1254,14,Education,24979,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1255,14,Office,23702,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1256,14,Office,37917,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1257,14,Office,61274,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1258,14,Education,273234,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1259,14,Education,71088,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1260,14,Office,86455,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1261,14,Office,42942,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1262,14,Office,65000,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1263,14,Education,97838,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1264,14,Education,33012,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1265,14,Food sales and service,35605,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1266,14,Public services,13469,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1267,14,Education,138977,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1268,14,Office,43007,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1269,14,Healthcare,56388,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1270,14,Entertainment/public assembly,18551,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1271,14,Public services,20540,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1272,14,Public services,247471,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1273,14,Office,104089,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1274,14,Office,17077,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1275,14,Office,114166,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1276,14,Office,53860,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1277,14,Office,45240,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1278,14,Education,79949,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1279,14,Office,64743,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1280,14,Lodging/residential,79900,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1281,14,Office,103138,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1282,14,Healthcare,12500,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1283,14,Public services,76537,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1284,14,Education,442438,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1285,14,Healthcare,130067,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1286,14,Healthcare,205472,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1287,14,Education,60582,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1288,14,Education,164206,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1289,14,Education,194441,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1290,14,Education,200442,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1291,14,Office,237546,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1292,14,Office,58196,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1293,14,Office,51471,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1294,14,Office,15649,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1295,14,Office,115676,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1296,14,Office,8836,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1297,14,Office,21469,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1298,14,Education,171084,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1299,14,Education,25401,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1300,14,Healthcare,25609,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1301,14,Education,62242,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1302,14,Office,90411,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1303,14,Healthcare,200000,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1304,14,Office,91363,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1305,14,Lodging/residential,37803,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1306,14,Lodging/residential,54172,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1307,14,Lodging/residential,66013,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1308,14,Lodging/residential,62279,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1309,14,Lodging/residential,58041,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1310,14,Lodging/residential,57274,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1311,14,Lodging/residential,66794,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1312,14,Lodging/residential,75000,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1313,14,Healthcare,68637,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1314,14,Education,73813,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1315,14,Entertainment/public assembly,82789,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1316,14,Entertainment/public assembly,49975,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1317,14,Entertainment/public assembly,180806,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1318,14,Entertainment/public assembly,73488,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1319,14,Entertainment/public assembly,287419,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1320,14,Entertainment/public assembly,34565,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1321,14,Entertainment/public assembly,370024,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1322,14,Entertainment/public assembly,166489,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1323,14,Office,87200,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1324,14,Entertainment/public assembly,84688,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1325,15,Entertainment/public assembly,155177,1915,NULL,silver.building_metadata,2026-11-16 14:41:46
+1326,15,Office,46981,1962,NULL,silver.building_metadata,2026-11-16 14:41:46
+1327,15,Education,98125,2011,NULL,silver.building_metadata,2026-11-16 14:41:46
+1328,15,Education,279840,2008,NULL,silver.building_metadata,2026-11-16 14:41:46
+1329,15,Technology/science,60100,1912,NULL,silver.building_metadata,2026-11-16 14:41:46
+1330,15,Education,173983,1986,NULL,silver.building_metadata,2026-11-16 14:41:46
+1331,15,Education,171008,1930,NULL,silver.building_metadata,2026-11-16 14:41:46
+1332,15,Education,47398,1912,NULL,silver.building_metadata,2026-11-16 14:41:46
+1333,15,Office,31316,1913,NULL,silver.building_metadata,2026-11-16 14:41:46
+1334,15,Office,130794,1933,NULL,silver.building_metadata,2026-11-16 14:41:46
+1335,15,Public services,136817,1953,NULL,silver.building_metadata,2026-11-16 14:41:46
+1336,15,Office,31053,1915,NULL,silver.building_metadata,2026-11-16 14:41:46
+1337,15,Office,14744,1910,NULL,silver.building_metadata,2026-11-16 14:41:46
+1338,15,Education,31415,1912,NULL,silver.building_metadata,2026-11-16 14:41:46
+1339,15,Education,140488,1961,NULL,silver.building_metadata,2026-11-16 14:41:46
+1340,15,Manufacturing/industrial,111518,1968,NULL,silver.building_metadata,2026-11-16 14:41:46
+1341,15,Education,18342,1960,NULL,silver.building_metadata,2026-11-16 14:41:46
+1342,15,Education,116854,1978,NULL,silver.building_metadata,2026-11-16 14:41:46
+1343,15,Office,110380,1985,NULL,silver.building_metadata,2026-11-16 14:41:46
+1344,15,Education,125507,1974,NULL,silver.building_metadata,2026-11-16 14:41:46
+1345,15,Education,20889,1976,NULL,silver.building_metadata,2026-11-16 14:41:46
+1346,15,Education,34875,1993,NULL,silver.building_metadata,2026-11-16 14:41:46
+1347,15,Education,322341,1995,NULL,silver.building_metadata,2026-11-16 14:41:46
+1348,15,Education,131271,2010,NULL,silver.building_metadata,2026-11-16 14:41:46
+1349,15,Manufacturing/industrial,7919,1970,NULL,silver.building_metadata,2026-11-16 14:41:46
+1350,15,Education,149762,2004,NULL,silver.building_metadata,2026-11-16 14:41:46
+1351,15,Office,40611,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1352,15,Office,42755,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1353,15,Religious worship,22201,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1354,15,Education,23232,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1355,15,Education,50567,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1356,15,Education,91253,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1357,15,Office,21618,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1358,15,Lodging/residential,61439,1903,NULL,silver.building_metadata,2026-11-16 14:41:46
+1359,15,Education,124289,1904,NULL,silver.building_metadata,2026-11-16 14:41:46
+1360,15,Entertainment/public assembly,111530,1988,NULL,silver.building_metadata,2026-11-16 14:41:46
+1361,15,Education,233863,1921,NULL,silver.building_metadata,2026-11-16 14:41:46
+1362,15,Education,113988,1923,NULL,silver.building_metadata,2026-11-16 14:41:46
+1363,15,Office,157933,1932,NULL,silver.building_metadata,2026-11-16 14:41:46
+1364,15,Utility,74922,1940,NULL,silver.building_metadata,2026-11-16 14:41:46
+1365,15,Lodging/residential,129664,1941,NULL,silver.building_metadata,2026-11-16 14:41:46
+1366,15,Office,87977,1947,NULL,silver.building_metadata,2026-11-16 14:41:46
+1367,15,Education,33695,1948,NULL,silver.building_metadata,2026-11-16 14:41:46
+1368,15,Entertainment/public assembly,199037,1949,NULL,silver.building_metadata,2026-11-16 14:41:46
+1369,15,Entertainment/public assembly,53194,1953,NULL,silver.building_metadata,2026-11-16 14:41:46
+1370,15,Education,4773,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1371,15,Public services,50577,1956,NULL,silver.building_metadata,2026-11-16 14:41:46
+1372,15,Education,16289,1957,NULL,silver.building_metadata,2026-11-16 14:41:46
+1373,15,Education,105434,2014,NULL,silver.building_metadata,2026-11-16 14:41:46
+1374,15,Office,159662,1956,NULL,silver.building_metadata,2026-11-16 14:41:46
+1375,15,Office,115288,1957,NULL,silver.building_metadata,2026-11-16 14:41:46
+1376,15,Public services,240026,1960,NULL,silver.building_metadata,2026-11-16 14:41:46
+1377,15,Education,74599,1984,NULL,silver.building_metadata,2026-11-16 14:41:46
+1378,15,Education,214505,1990,NULL,silver.building_metadata,2026-11-16 14:41:46
+1379,15,Office,49553,1963,NULL,silver.building_metadata,2026-11-16 14:41:46
+1380,15,Education,204029,2010,NULL,silver.building_metadata,2026-11-16 14:41:46
+1381,15,Office,84615,1963,NULL,silver.building_metadata,2026-11-16 14:41:46
+1382,15,Public services,243072,1965,NULL,silver.building_metadata,2026-11-16 14:41:46
+1383,15,Education,105612,1967,NULL,silver.building_metadata,2026-11-16 14:41:46
+1384,15,Education,56969,1967,NULL,silver.building_metadata,2026-11-16 14:41:46
+1385,15,Education,124521,1967,NULL,silver.building_metadata,2026-11-16 14:41:46
+1386,15,Entertainment/public assembly,82035,1975,NULL,silver.building_metadata,2026-11-16 14:41:46
+1387,15,Office,187041,1973,NULL,silver.building_metadata,2026-11-16 14:41:46
+1388,15,Healthcare,45465,1990,NULL,silver.building_metadata,2026-11-16 14:41:46
+1389,15,Entertainment/public assembly,17104,1953,NULL,silver.building_metadata,2026-11-16 14:41:46
+1390,15,Entertainment/public assembly,93608,1951,NULL,silver.building_metadata,2026-11-16 14:41:46
+1391,15,Entertainment/public assembly,68693,1956,NULL,silver.building_metadata,2026-11-16 14:41:46
+1392,15,Entertainment/public assembly,76153,1963,NULL,silver.building_metadata,2026-11-16 14:41:46
+1393,15,Entertainment/public assembly,151900,1990,NULL,silver.building_metadata,2026-11-16 14:41:46
+1394,15,Entertainment/public assembly,16351,2002,NULL,silver.building_metadata,2026-11-16 14:41:46
+1395,15,Lodging/residential,98624,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1396,15,Lodging/residential,96336,1913,NULL,silver.building_metadata,2026-11-16 14:41:46
+1397,15,Lodging/residential,19984,1914,NULL,silver.building_metadata,2026-11-16 14:41:46
+1398,15,Lodging/residential,20291,1925,NULL,silver.building_metadata,2026-11-16 14:41:46
+1399,15,Lodging/residential,166814,1929,NULL,silver.building_metadata,2026-11-16 14:41:46
+1400,15,Lodging/residential,21168,1928,NULL,silver.building_metadata,2026-11-16 14:41:46
+1401,15,Lodging/residential,168791,1946,NULL,silver.building_metadata,2026-11-16 14:41:46
+1402,15,Lodging/residential,133594,1961,NULL,silver.building_metadata,2026-11-16 14:41:46
+1403,15,Lodging/residential,78438,2004,NULL,silver.building_metadata,2026-11-16 14:41:46
+1404,15,Lodging/residential,169290,2006,NULL,silver.building_metadata,2026-11-16 14:41:46
+1405,15,Lodging/residential,142901,2007,NULL,silver.building_metadata,2026-11-16 14:41:46
+1406,15,Lodging/residential,136522,2005,NULL,silver.building_metadata,2026-11-16 14:41:46
+1407,15,Lodging/residential,83141,2006,NULL,silver.building_metadata,2026-11-16 14:41:46
+1408,15,Entertainment/public assembly,28760,2007,NULL,silver.building_metadata,2026-11-16 14:41:46
+1409,15,Lodging/residential,48881,1902,NULL,silver.building_metadata,2026-11-16 14:41:46
+1410,15,Office,11524,1994,NULL,silver.building_metadata,2026-11-16 14:41:46
+1411,15,Education,9111,1958,NULL,silver.building_metadata,2026-11-16 14:41:46
+1412,15,Lodging/residential,39538,1953,NULL,silver.building_metadata,2026-11-16 14:41:46
+1413,15,Lodging/residential,65999,1975,NULL,silver.building_metadata,2026-11-16 14:41:46
+1414,15,Lodging/residential,65663,1975,NULL,silver.building_metadata,2026-11-16 14:41:46
+1415,15,Lodging/residential,40492,1975,NULL,silver.building_metadata,2026-11-16 14:41:46
+1416,15,Lodging/residential,41236,1975,NULL,silver.building_metadata,2026-11-16 14:41:46
+1417,15,Lodging/residential,40451,1975,NULL,silver.building_metadata,2026-11-16 14:41:46
+1418,15,Lodging/residential,41302,1975,NULL,silver.building_metadata,2026-11-16 14:41:46
+1419,15,Lodging/residential,40629,1975,NULL,silver.building_metadata,2026-11-16 14:41:46
+1420,15,Entertainment/public assembly,95079,1975,NULL,silver.building_metadata,2026-11-16 14:41:46
+1421,15,Education,47934,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1422,15,Lodging/residential,19876,1932,NULL,silver.building_metadata,2026-11-16 14:41:46
+1423,15,Lodging/residential,18277,1965,NULL,silver.building_metadata,2026-11-16 14:41:46
+1424,15,Lodging/residential,24103,1964,NULL,silver.building_metadata,2026-11-16 14:41:46
+1425,15,Utility,4071,1990,NULL,silver.building_metadata,2026-11-16 14:41:46
+1426,15,Entertainment/public assembly,15450,1948,NULL,silver.building_metadata,2026-11-16 14:41:46
+1427,15,Education,180625,1933,NULL,silver.building_metadata,2026-11-16 14:41:46
+1428,15,Education,28432,1933,NULL,silver.building_metadata,2026-11-16 14:41:46
+1429,15,Education,40461,2002,NULL,silver.building_metadata,2026-11-16 14:41:46
+1430,15,Office,53303,1981,NULL,silver.building_metadata,2026-11-16 14:41:46
+1431,15,Public services,111360,2000,NULL,silver.building_metadata,2026-11-16 14:41:46
+1432,15,Education,160673,1968,NULL,silver.building_metadata,2026-11-16 14:41:46
+1433,15,Education,28084,1913,NULL,silver.building_metadata,2026-11-16 14:41:46
+1434,15,Education,33148,1967,NULL,silver.building_metadata,2026-11-16 14:41:46
+1435,15,Education,9552,1961,NULL,silver.building_metadata,2026-11-16 14:41:46
+1436,15,Manufacturing/industrial,11302,1937,NULL,silver.building_metadata,2026-11-16 14:41:46
+1437,15,Education,111518,1968,NULL,silver.building_metadata,2026-11-16 14:41:46
+1438,15,Education,108971,1990,NULL,silver.building_metadata,2026-11-16 14:41:46
+1439,15,Education,56497,1957,NULL,silver.building_metadata,2026-11-16 14:41:46
+1440,15,Lodging/residential,150294,1987,NULL,silver.building_metadata,2026-11-16 14:41:46
+1441,15,Education,30143,1951,NULL,silver.building_metadata,2026-11-16 14:41:46
+1442,15,Public services,99541,1993,NULL,silver.building_metadata,2026-11-16 14:41:46
+1443,15,Education,40311,1913,NULL,silver.building_metadata,2026-11-16 14:41:46
+1444,15,Entertainment/public assembly,19619,1914,NULL,silver.building_metadata,2026-11-16 14:41:46
+1445,15,Education,4298,NULL,NULL,silver.building_metadata,2026-11-16 14:41:46
+1446,15,Entertainment/public assembly,11265,1997,NULL,silver.building_metadata,2026-11-16 14:41:46
+1447,15,Lodging/residential,29775,2001,NULL,silver.building_metadata,2026-11-16 14:41:46
+1448,15,Office,92271,2001,NULL,silver.building_metadata,2026-11-16 14:41:46

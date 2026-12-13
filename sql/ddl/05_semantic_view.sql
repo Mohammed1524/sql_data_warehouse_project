@@ -1,3 +1,8 @@
+-- ============================================================
+-- 05_semantic_view.sql   (was: SQLQuery13.sql in the repo root)
+-- Semantic layer: one denormalized view joining the fact with dim_building.
+-- Run AFTER: 02_populate_gold_layer.sql
+-- ============================================================
 USE dm_course;
 GO
 

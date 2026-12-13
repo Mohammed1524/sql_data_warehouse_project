@@ -1,3 +1,3 @@
- # Ignore raw CSV data files
+# Ignore raw CSV data files
 data/raw/*.csv
-data/raw/*.zip
+python/fact_energy_daily.csv
